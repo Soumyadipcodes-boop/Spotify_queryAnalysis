@@ -426,3 +426,6 @@ demonstrating practical skills in data exploration, aggregation,
 subqueries, CTEs, and window functions.
 
 Feedback and suggestions are welcome!
+
+Also you can connect with me through Linkedin : 
+linkedin.com/in/soumyadip-mukherjee18
