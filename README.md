@@ -40,8 +40,6 @@ streaming data.
 -   Other attributes: `licensed`, `official_video`, `streams`,
     `energy_liveness`, `most_played_on`
 
-> Add the original dataset source link here if you want to credit the
-> dataset provider.
 
 ## Database and Table Schema
 
@@ -427,5 +425,4 @@ subqueries, CTEs, and window functions.
 
 Feedback and suggestions are welcome!
 
-Also you can connect with me through Linkedin : 
-linkedin.com/in/soumyadip-mukherjee18
+Also, you can connect with me through [LinkedIn](https://www.linkedin.com/in/soumyadip-mukherjee18/).
